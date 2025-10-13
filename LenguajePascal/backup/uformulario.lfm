@@ -1,0 +1,92 @@
+object Form1: TForm1
+  Left = 4240
+  Height = 823
+  Top = 205
+  Width = 529
+  Caption = 'Form1'
+  ClientHeight = 823
+  ClientWidth = 529
+  DesignTimePPI = 120
+  Menu = MainMenu1
+  LCLVersion = '4.0.0.4'
+  OnCreate = FormCreate
+  object Edit1: TEdit
+    Left = 56
+    Height = 28
+    Top = 248
+    Width = 316
+    TabOrder = 0
+  end
+  object Edit2: TEdit
+    Left = 56
+    Height = 28
+    Top = 360
+    Width = 316
+    TabOrder = 1
+  end
+  object Label1: TLabel
+    Left = 56
+    Height = 28
+    Top = 208
+    Width = 73
+    Caption = 'Entrada'
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -20
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object Label2: TLabel
+    Left = 56
+    Height = 28
+    Top = 320
+    Width = 57
+    Caption = 'Salida'
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -20
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object MainMenu1: TMainMenu
+    Left = 128
+    Top = 32
+    object MenuItem1: TMenuItem
+      Caption = 'Menu'
+      object MenuItem2: TMenuItem
+        Caption = 'Cargar Numero'
+        OnClick = MenuItem2Click
+      end
+      object MenuItem3: TMenuItem
+        Caption = 'Mostrar Numero'
+        OnClick = MenuItem3Click
+      end
+      object MenuItem4: TMenuItem
+        Caption = 'Contar Numero Pares'
+        OnClick = MenuItem4Click
+      end
+      object MenuItem5: TMenuItem
+        Caption = 'Invertir'
+        OnClick = MenuItem5Click
+      end
+      object MenuItem6: TMenuItem
+        Caption = 'VerificarPrimo'
+        OnClick = MenuItem6Click
+      end
+      object MenuItem7: TMenuItem
+        Caption = 'ContarDigitos'
+        OnClick = MenuItem7Click
+      end
+      object MenuItem8: TMenuItem
+        Caption = 'VerificarPar'
+        OnClick = MenuItem8Click
+      end
+      object MenuItem9: TMenuItem
+        Caption = 'Modelo1'
+        OnClick = MenuItem9Click
+      end
+    end
+  end
+end
